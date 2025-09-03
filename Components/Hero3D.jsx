@@ -1,7 +1,7 @@
 import React, { useRef, useEffect, useState } from 'react';
 import * as THREE from 'three';
 
-export default function Hero3D() {
+const Hero3D = () => {
   const mountRef = useRef(null);
   const sceneRef = useRef(null);
   const rendererRef = useRef(null);
@@ -126,4 +126,6 @@ export default function Hero3D() {
       aria-hidden="true"
     />
   );
-}
+};
+
+export default Hero3D;
